@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4f46e5" />
+      <stop offset="100%" stop-color="#7c3aed" />
+    </linearGradient>
+    <linearGradient id="wave" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a5b4fc" />
+      <stop offset="100%" stop-color="#ffffff" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="128" fill="url(#bg)" />
+  <g fill="none" stroke="url(#wave)" stroke-width="24" stroke-linecap="round">
+    <path d="M128 256v0" stroke-width="32" />
+    <path d="M176 216v80" />
+    <path d="M224 160v192" />
+    <path d="M272 120v272" />
+    <path d="M320 176v160" />
+    <path d="M368 224v64" />
+    <path d="M416 256v0" stroke-width="32" />
+  </g>
+  <!-- Android sound wave badge -->
+  <circle cx="272" cy="256" r="14" fill="#ffffff" />
+</svg>

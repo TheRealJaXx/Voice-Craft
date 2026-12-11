@@ -1,0 +1,6 @@
+{
+  "name": "Natural Voice Studio",
+  "description": "Android app for generating natural, expressive human-like voices from text using AI speech synthesis.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
